@@ -1842,6 +1842,7 @@
     inner.innerHTML = section === 'counters' ? countersInnerHTML(p) : rollsInnerHTML(p);
 
     submenuOpenFor = {id:id, section:section};
+    refreshSeat(id);
 
     let panel = document.getElementById('submenuPanel');
     panel.dataset.seat = id;
